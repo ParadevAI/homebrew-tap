@@ -1,28 +1,28 @@
 class Superset < Formula
   desc "CLI and host-service for Paradev"
   homepage "https://paradev.com"
-  version "2.0.13"
+  version "2.0.14"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/paradevai/paradev/releases/download/cli-v#{version}/superset-darwin-arm64.tar.gz"
-      sha256 "fdf45cd2e68a328261ef7340008ece5f9803b377e1b7ba9254c70c7e4a771afd"
+      sha256 "4dcd1a1ef68cd58df0135a7359f8fb7488a714a4c0c41ec9e14ff5cc4b45aa7d"
     end
     on_intel do
       url "https://github.com/paradevai/paradev/releases/download/cli-v#{version}/superset-darwin-x64.tar.gz"
-      sha256 "72acc173d065f087649b6d5da18ffb75460e2a1e4ec19e3e30ac46ace6df1a23"
+      sha256 "a5c601dbcdbd91096f573468e8772ede826cdeb61d7ef94c12f19ee8922220f7"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/paradevai/paradev/releases/download/cli-v#{version}/superset-linux-x64.tar.gz"
-      sha256 "7a9a2bf671f073081a842e9fd67a62a2ebac76a9b619773b44f0ea2ab2c79f49"
+      sha256 "29f8f68d1310f04eda19810f6956a223fb4f35676e65f6b468c4b3e9dd013b1c"
     end
     on_arm do
       url "https://github.com/paradevai/paradev/releases/download/cli-v#{version}/superset-linux-arm64.tar.gz"
-      sha256 "6343f2aed3cb45b492148864caf8a7bf554641aaef04a9b64b2737bf3bdc811f"
+      sha256 "999c777820b97f32e9ab1bd06ffcf7a124aa37239faf526a5a1e4cca369213cc"
     end
   end
 
