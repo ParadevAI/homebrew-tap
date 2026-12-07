@@ -26,6 +26,8 @@ class Superset < Formula
     end
   end
 
+  conflicts_with "paradevai/tap/paradev", because: "both install the `superset` and `paradev` commands"
+
   def install
     libexec.install Dir["*"]
     bin.install_symlink libexec/"bin/superset"
@@ -34,7 +36,7 @@ class Superset < Formula
   end
 
   test do
-    assert_match "superset", shell_output("#{bin}/superset --version")
-    assert_match "superset", shell_output("#{bin}/paradev --version")
+    assert_match version.to_s, shell_output("#{bin}/superset --version")
+    assert_match version.to_s, shell_output("#{bin}/paradev --version")
   end
 end
